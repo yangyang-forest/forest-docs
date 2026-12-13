@@ -1,0 +1,15 @@
+{
+  "name": "숲가꾸기 사업문서",
+  "short_name": "사업문서",
+  "description": "숲가꾸기 원가계산(설계·계약·준공)과 착공~완료보고 문서 점검. © 산림청 양양국유림관리소 류진 (2026.12.13.)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f2",
+  "theme_color": "#2e6b3a",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
